@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fluopro-bg: #f4f8f1;
+  --color-fluopro-teal: #1a7a6a;
+  --color-fluopro-teal-light: #2d9a88;
+  --color-fluopro-dark: #0f4c42;
+  --color-fluopro-cream: #fafcf8;
+}
+
+body {
+  background-color: var(--color-fluopro-bg);
+  color: var(--color-fluopro-dark);
+}
